@@ -8,7 +8,7 @@ JS8Grandma 0.107 on an iPhone. Tap a picture to see it full size.
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="screenshots/01-antenna-check.png"><img src="screenshots/01-antenna-check.png" width="240" alt="Antenna check"></a><br><sub>The program verifies that an antenna is attached before allowing it to transmit.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/01-antenna-check.png"><img src="screenshots/01-antenna-check.png" width="240" alt="Antenna check"></a><br><sub>The program verifies that the sound card interface is found, that your radio is on, and that an antenna is attached before allowing it to transmit.</sub></td>
     <td align="center" width="33%"><a href="screenshots/02-contact.png"><img src="screenshots/02-contact.png" width="240" alt="Contact"></a><br><sub>Contact</sub></td>
     <td align="center" width="33%"><a href="screenshots/03-text-via-aprs.png"><img src="screenshots/03-text-via-aprs.png" width="240" alt="Text via APRS"></a><br><sub>Text via APRS</sub></td>
   </tr>
