@@ -9,23 +9,23 @@ JS8Grandma 0.107 on an iPhone. Tap a picture to see it full size.
 <table>
   <tr>
     <td align="center" width="33%"><a href="screenshots/01-antenna-check.png"><img src="screenshots/01-antenna-check.png" width="240" alt="Antenna check"></a><br><sub>The program verifies that the sound card interface is found, that your radio is on, that JS8Call is running, and that an antenna is attached before allowing it to transmit.</sub></td>
-    <td align="center" width="33%"><a href="screenshots/02-contact.png"><img src="screenshots/02-contact.png" width="240" alt="Contact"></a><br><sub>Contact</sub></td>
-    <td align="center" width="33%"><a href="screenshots/03-text-via-aprs.png"><img src="screenshots/03-text-via-aprs.png" width="240" alt="Text via APRS"></a><br><sub>Text via APRS</sub></td>
+    <td align="center" width="33%"><a href="screenshots/02-contact.png"><img src="screenshots/02-contact.png" width="240" alt="Contact"></a><br><sub>You can send text messages to non-hams over the radio or via cell.  </sub></td>
+    <td align="center" width="33%"><a href="screenshots/03-text-via-aprs.png"><img src="screenshots/03-text-via-aprs.png" width="240" alt="Text via APRS"></a><br><sub>You can not only text non-hams over the radio, but you can get replies too.</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="screenshots/04-settings.png"><img src="screenshots/04-settings.png" width="240" alt="Settings"></a><br><sub>Settings</sub></td>
-    <td align="center" width="33%"><a href="screenshots/05-raw-messages.png"><img src="screenshots/05-raw-messages.png" width="240" alt="Raw Messages"></a><br><sub>Raw Messages</sub></td>
-    <td align="center" width="33%"><a href="screenshots/06-heartbeat.png"><img src="screenshots/06-heartbeat.png" width="240" alt="Heartbeat"></a><br><sub>Heartbeat</sub></td>
+    <td align="center" width="33%"><a href="screenshots/04-settings.png"><img src="screenshots/04-settings.png" width="240" alt="Settings"></a><br><sub>Lots of settings to make it easy for grandma to use ... or to provide you with a full-feature JS8 client.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/05-raw-messages.png"><img src="screenshots/05-raw-messages.png" width="240" alt="Raw Messages"></a><br><sub>Verify everything is working by watching raw messages come in.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/06-heartbeat.png"><img src="screenshots/06-heartbeat.png" width="240" alt="Heartbeat"></a><br><sub>Check conditions by sending heartbeat messages (to @ALLCALL or to your custom @groups) and see who responds.</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="screenshots/07-radio-antenna.png"><img src="screenshots/07-radio-antenna.png" width="240" alt="Radio &amp; Antenna"></a><br><sub>Radio &amp; Antenna</sub></td>
-    <td align="center" width="33%"><a href="screenshots/08-cqs.png"><img src="screenshots/08-cqs.png" width="240" alt="CQs"></a><br><sub>CQs</sub></td>
-    <td align="center" width="33%"><a href="screenshots/09-messages-settings.png"><img src="screenshots/09-messages-settings.png" width="240" alt="Messages settings"></a><br><sub>Messages settings</sub></td>
+    <td align="center" width="33%"><a href="screenshots/07-radio-antenna.png"><img src="screenshots/07-radio-antenna.png" width="240" alt="Radio &amp; Antenna"></a><br><sub>Select your radio, power output, audio devices (but it does a great job finding them automagically, and your antenna.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/08-cqs.png"><img src="screenshots/08-cqs.png" width="240" alt="CQs"></a><br><sub>Choose whether you can CQ or answer CQs, set a minimum SNR before you're notified, and choose how you're notified.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/09-messages-settings.png"><img src="screenshots/09-messages-settings.png" width="240" alt="Messages settings"></a><br><sub>Choose how messages are sent to other stations.</sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><a href="screenshots/10-about.png"><img src="screenshots/10-about.png" width="240" alt="About"></a><br><sub>About</sub></td>
-    <td align="center" width="33%"><a href="screenshots/11-software-update.png"><img src="screenshots/11-software-update.png" width="240" alt="Software Update"></a><br><sub>Software Update</sub></td>
-    <td align="center" width="33%"><a href="screenshots/12-general.png"><img src="screenshots/12-general.png" width="240" alt="General"></a><br><sub>General</sub></td>
+    <td align="center" width="33%"><a href="screenshots/10-about.png"><img src="screenshots/10-about.png" width="240" alt="About"></a><br><sub>If you like the program, how about buying me a cigar and a shot of whiskey?</sub></td>
+    <td align="center" width="33%"><a href="screenshots/11-software-update.png"><img src="screenshots/11-software-update.png" width="240" alt="Software Update"></a><br><sub>Keep JS8Grandma up-to-date.  So easy even grandma can do it.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/12-general.png"><img src="screenshots/12-general.png" width="240" alt="General"></a><br><sub>You can put Settings under password control so that grandma can't muck things up.</sub></td>
   </tr>
 </table>
 
