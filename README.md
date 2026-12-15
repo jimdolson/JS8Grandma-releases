@@ -27,6 +27,10 @@ JS8Grandma 0.107 on an iPhone. Tap a picture to see it full size.
     <td align="center" width="33%"><a href="screenshots/11-software-update.png"><img src="screenshots/11-software-update.png" width="240" alt="Software Update"></a><br><sub>Keep JS8Grandma up-to-date.  So easy even grandma can do it.</sub></td>
     <td align="center" width="33%"><a href="screenshots/12-general.png"><img src="screenshots/12-general.png" width="240" alt="General"></a><br><sub>You can put Settings under password control so that grandma can't muck things up.</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="33%"><a href="screenshots/13-fcc-ised-database.png"><img src="screenshots/13-fcc-ised-database.png" width="240" alt="FCC/ISED Database"></a><br><sub>Names and addresses of every US and Canadian ham, updated weekly, so heartbeat answers and contact cards show who and where.</sub></td>
+    <td align="center" width="33%"><a href="screenshots/14-contacts-settings.png"><img src="screenshots/14-contacts-settings.png" width="240" alt="Contacts settings"></a><br><sub>Stations you hear can be added to Contacts automatically, with their name and grid square.</sub></td>
+  </tr>
 </table>
 
 This page holds the downloads. Get the newest one from [Releases](https://github.com/jimdolson/JS8Grandma-releases/releases).
