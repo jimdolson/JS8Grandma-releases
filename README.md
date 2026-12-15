@@ -1,6 +1,6 @@
 ﻿# JS8Grandma
 
-JS8 messaging so simple even a grandma can use it. JS8Grandma runs next to a QRP-Labs QDX (or a Yaesu FT-891 with a Digirig) and is used from a phone's or computer's web browser on the home network.
+JS8 messaging from your smartphone so simple that even your grandma could use it - yet configurable enough for the hardcore JS8Call user. Designed to work with the Yaesu FT-891 with a Digirig DR-891 interface and also the QRP-Labs QDX and QMX transceivers. More transceivers to be added soon.
 
 This page holds the downloads. Get the newest one from [Releases](https://github.com/jimdolson/JS8Grandma-releases/releases).
 
