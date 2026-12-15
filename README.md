@@ -1,6 +1,8 @@
 ﻿# JS8Grandma
 
-JS8 messaging from your smartphone so simple that even your grandma could use it - yet configurable enough for the hardcore JS8Call user. Designed to work with the Yaesu FT-891 with a Digirig DR-891 interface and also the QRP-Labs QDX and QMX transceivers. More transceivers to be added soon.
+JS8 messaging from your smartphone so simple that even your grandma could use it - yet configurable enough for the hardcore JS8Call user. Designed to work with the Yaesu FT-891 with a Digirig DR-891 interface and also the QRP-Labs QDX and QMX transceivers. More transceivers to be added soon.  
+
+JS8Grandma was written after a discussion on The Tech Prepper's Discord bemoaning the fact that there was no communications system that weas easy enough for Grandma to use.  JS8Grandma aims to be that solution, but by using Settings to enable more options, it becomes a full-featured JS8Call font-end for your smartphone.
 
 ## Screenshots
 
